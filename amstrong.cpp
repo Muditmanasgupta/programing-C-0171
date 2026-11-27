@@ -5,9 +5,10 @@ using namespace std;
 
 int main() {
     int a, b, c, d;
-    int n;
+    int n,m;
     cout << "input a 4 digit no. " << endl;
     cin >> n;
+    m=n;
     a = n % 10;
     n = n / 10;
     b = n % 10;
